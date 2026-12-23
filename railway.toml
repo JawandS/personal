@@ -1,0 +1,6 @@
+[build]
+buildCommand = "node server.mjs --check && node --test server.test.mjs"
+
+[deploy]
+startCommand = "node server.mjs"
+healthcheckPath = "/"

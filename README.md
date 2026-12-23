@@ -1,3 +1,11 @@
+# Shoreline
+
+The production website at [jawand.dev](https://jawand.dev) is served by `server.mjs`. Railway uses the build and start commands in `railway.toml`. Run `node server.mjs` on Node 22+ to preview at http://localhost:3000. Run `node --test server.test.mjs` before publishing.
+
+Edit `site/index.html` and `site/style.css`. Restart the server to inline CSS and compress the page. Use a new filename when replacing a versioned asset. The AVIF backgrounds come from public/nature.webp. The WOFF2 subsets of Newsreader and Source Sans 3 have licenses in site/. Only the public page and its assets are served. Use LinkedIn and GitHub for contact.
+
+The original Next.js project and npm commands remain available below.
+
 # Personal Site
 
 Next.js personal website for Jawand Singh, deployed on Railway. Components from [React Bits](https://reactbits.dev/).
